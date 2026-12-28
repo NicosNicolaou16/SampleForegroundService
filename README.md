@@ -78,7 +78,7 @@ To use a foreground service for location, you must declare the appropriate permi
 - **Target SDK:** **37**
 - **Minimum SDK:** **29**
 - **Kotlin Version:** **2.4.0**
-- **Gradle Version:** **9.2.1**
+- **AGP Version:** **9.5.3**
 - **Gradle Version:** **9.9.4**
 
 ## 📚 References
