@@ -9,6 +9,7 @@ android {
     namespace = "com.nicos.sampleforegroundservice"
     buildToolsVersion = "37.0.0"
     compileSdk = 37
+    compileSdkMinor = 2
 
     defaultConfig {
         applicationId = "com.nicos.sampleforegroundservice"
@@ -44,7 +45,6 @@ android {
             excludes += "/META-INF/{AL2.0,LGPL2.1}"
         }
     }
-    compileSdkMinor = 2
 }
 kotlin {
     compilerOptions {
